@@ -1,0 +1,6 @@
+@innexa_api_sist_ventas_HostAddress = http://localhost:5295
+
+GET {{innexa_api_sist_ventas_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
